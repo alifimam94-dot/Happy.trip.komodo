@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Trip Labuan Bajo - Komodo National Park</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ocean: '#0A7C92',
+                        oceanLight: '#14919B',
+                        sand: '#F2E8D6',
+                        coral: '#E8745C'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Poppins', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .text-shadow { text-shadow: 0 2px 4px rgba(0,0,0,0.3); }
+            .bg-blur { backdrop-filter: blur(8px); }
+            .card-shadow { box-shadow: 0 8px 30px rgba(10, 124, 146, 0.12); }
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body class="font-sans text-gray-800 bg-white antialiased scroll-smooth">
+
+<!-- Navigasi -->
+<nav class="fixed top-0 left-0 w-full z-50 bg-white/90 bg-blur shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+        <a href="#" class="font-display font-bold text-ocean text-xl">Komodo Open Trip</a>
+        <div class="hidden md:flex gap-6 text-sm font-medium">
+            <a href="#keunggulan" class="hover:text-ocean transition-colors">Keunggulan</a>
+            <a href="#paket" class="hover:text-ocean transition-colors">Paket Trip</a>
+            <a href="#testimoni" class="hover:text-ocean transition-colors">Testimoni</a>
+            <a href="#faq" class="hover:text-ocean transition-colors">FAQ</a>
+            <a href="#booking" class="hover:text-ocean transition-colors">Kontak</a>
+        </div>
+        <a href="https://wa.me/6285737536389?text=Halo%20Tim!%20Saya%20tertarik%20ikut%20Open%20Trip%20Komodo.%20Boleh%20tanya%20info%20lebih%20lanjut?" target="_blank" 
+           class="bg-green-500 text-white px-4 py-2 rounded-full text-sm font-semibold hover:bg-green-600 transition-all shadow-md">
+            <i class="fa-brands fa-whatsapp mr-1"></i> Hubungi WA
+        </a>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-16 overflow-hidden">
+    <div class="absolute inset-0 z-0">
+        <img src="https://i.imgur.com/your-padar-image.jpg" 
+             alt="Pemandangan Taman Nasional Komodo" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-gradient-to-b from-ocean/70 via-ocean/50 to-black/60"></div>
+    </div>
+    <div class="relative z-10 max-w-5xl mx-auto text-center px-4 text-white">
+        <h1 class="font-display font-extrabold text-4xl md:text-6xl lg:text-7xl leading-tight mb-6 text-shadow">
+            Jelajahi Surga Dunia yang Asli<br>
+            <span class="text-sand">Berlayar Nyaman di Taman Nasional Komodo</span>
+        </h1>
+        <p class="text-lg md:text-xl mb-10 max-w-3xl mx-auto text-sand/90">
+            Nikmati pengalaman berlayar tak terlupakan bersama sesama wisatawan. Jelajahi pulau naga, pantai berpasir merah muda, dan laut tempat manta raksasa berenang — semua dalam satu perjalanan.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="#paket" class="bg-coral text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-coral/90 transition-all shadow-lg">
+                Lihat Paket & Harga
+            </a>
+            <a href="https://wa.me/6285737536389?text=Halo%20Tim!%20Saya%20tertarik%20ikut%20Open%20Trip%20Komodo.%20Boleh%20tanya%20info%20lebih%20lanjut?" target="_blank" 
+               class="bg-white/20 backdrop-blur-sm text-white border-2 border-white/40 px-8 py-4 rounded-full text-lg font-semibold hover:bg-white/30 transition-all">
+                <i class="fa-brands fa-whatsapp mr-2"></i> Tanya Lewat WhatsApp
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Keunggulan Kami -->
+<section id="keunggulan" class="bg-sand/30 py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-14">
+            <h2 class="font-display text-3xl md:text-5xl font-bold text-ocean mb-4">Kenapa Memilih Kami?</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">4 alasan utama mengapa ratusan wisatawan mempercayakan perjalanan Komodo bersama kami</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="bg-white p-6 rounded-2xl card-shadow text-center">
+                <div class="w-16 h-16 bg-ocean/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fa-solid fa-ship text-ocean text-2xl"></i>
+                </div>
+                <h3 class="font-display text-xl font-bold text-ocean mb-2">Kapal Nyaman & Terawat</h3>
+                <p class="text-gray-600">Kabin ber-AC, kamar mandi dalam, dek terbuka luas. Tidur nyaman, bangun disambut pemandangan laut biru.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl card-shadow text-center">
+                <div class="w-16 h-16 bg-ocean/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fa-solid fa-tag text-ocean text-2xl"></i>
+                </div>
+                <h3 class="font-display text-xl font-bold text-ocean mb-2">Harga Transparan</h3>
+                <p class="text-gray-600">Tidak ada biaya tersembunyi! Jadwal keberangkatan tetap setiap minggu — tidak dibatalkan meski bepergian sendiri.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl card-shadow text-center">
+                <div class="w-16 h-16 bg-ocean/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fa-solid fa-compass text-ocean text-2xl"></i>
+                </div>
+                <h3 class="font-display text-xl font-bold text-ocean mb-2">Pemandu Berpengalaman</h3>
+                <p class="text-gray-600">Tahu setiap spot terbaik Komodo. Berbahasa Indonesia & Inggris, siap jelaskan sejarah dan satwa lokal.</p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl card-shadow text-center">
+                <div class="w-16 h-16 bg-ocean/10 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fa-solid fa-users text-ocean text-2xl"></i>
+                </div>
+                <h3 class="font-display text-xl font-bold text-ocean mb-2">Bertemu Teman Baru</h3>
+                <p class="text-gray-600">Konsep open trip — hemat biaya, tidak sendirian, bertemu wisatawan dari berbagai kota & negara.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Paket Perjalanan -->
+<section id="paket" class="py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-14">
+            <span class="text-coral font-semibold text-sm uppercase tracking-wider">Pilihan Paket Perjalanan</span>
+            <h2 class="font-display text-3xl md:text-5xl font-bold text-ocean mt-2 mb-4">Pilih Durasi Petualangan Anda</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Keberangkatan rutin setiap minggu dari pelabuhan Labuan Bajo</p>
+        </div>
+
+        <div class="grid lg:grid-cols-2 gap-10">
+
+            <!-- Paket 3D2N -->
+            <div class="bg-white border border-sand rounded-3xl overflow-hidden card-shadow">
+                <div class="bg-ocean text-white p-6 text-center">
+                    <h3 class="font-display text-2xl md:text-3xl font-bold mb-2">3 Hari 2 Malam</h3>
+                    <p class="text-sand/90 mb-3">Eksplorasi Lengkap Komodo</p>
+                    <div class="text-3xl font-bold">Rp 3.499.000 <span class="text-lg font-normal">/ orang</span></div>
+                    <span class="inline-block mt-2 bg-coral px-3 py-1 rounded-full text-sm font-semibold">Paling Populer</span>
+                </div>
+
+                <div class="p-7">
+                    <h4 class="font-semibold text-lg text-ocean mb-4">Destinasi yang Dikunjungi:</h4>
+                    <ul class="space-y-2 text-gray-700 mb-6">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Pulau Padar — Pemandangan ikonik tiga teluk</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Pink Beach — Pantai pasir merah muda</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Pulau Komodo — Bertemu naga asli</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Manta Point — Berenang bersama manta</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Taka Makassar — Pasir putih tenggelam</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Pulau Kanawa — Snorkeling & pemandangan tenang</li>
+                    </ul>
+
+                    <h4 class="font-semibold text-lg text-ocean mb-4">Rincian Perjalanan:</h4>
+                    <div class="space-y-4 text-gray-700">
+                        <div class="bg-sand/30 p-4 rounded-xl">
+                            <p class="font-bold text-ocean">Hari 1: Labuan Bajo → Padar → Pink Beach</p>
+                            <p class="text-sm">Penjemputan hotel, naik kapal, trekking Padar, bersantai di Pink Beach, bermalam di laut.</p>
+                        </div>
+                        <div class="bg-sand/30 p-4 rounded-xl">
+                            <p class="font-bold text-ocean">Hari 2: Pulau Komodo → Manta Point → Taka Makassar</p>
+                            <p class="text-sm">Trekking lihat naga, snorkeling bersama manta raksasa, berjalan di pasir putih tengah laut.</p>
+                        </div>
+                        <div class="bg-sand/30 p-4 rounded-xl">
+                            <p class="font-bold text-ocean">Hari 3: Pulau Kanawa → Kembali ke Labuan Bajo</p>
+                            <p class="text-sm">Snorkeling santai, perjalanan pulang, antar ke hotel/bandara — perjalanan selesai.</p>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/6285737536389?text=Halo%20Tim!%20Saya%20tertarik%20ikut%20Paket%203D2N%20Komodo.%20Boleh%20info%20jadwal%20dan%20ketersediaan?%0A%0A📅%20Tanggal%3A%0A👥%20Jumlah%20orang%3A" target="_blank"
+                       class="mt-6 block w-full bg-ocean text-white text-center py-3 rounded-full font-semibold hover:bg-oceanLight transition-colors">
+                        Pesan Paket 3D2N via WhatsApp
+                    </a>
+                </div>
+            </div>
+
+            <!-- Paket 2D1N -->
+            <div class="bg-white border border-sand rounded-3xl overflow-hidden card-shadow">
+                <div class="bg-coral text-white p-6 text-center">
+                    <h3 class="font-display text-2xl md:text-3xl font-bold mb-2">2 Hari 1 Malam</h3>
+                    <p class="text-white/90 mb-3">Petualangan Singkat & Padat</p>
+                    <div class="text-3xl font-bold">Rp 2.199.000 <span class="text-lg font-normal">/ orang</span></div>
+                    <span class="inline-block mt-2 bg-white/20 px-3 py-1 rounded-full text-sm font-semibold">Waktu Terbatas?</span>
+                </div>
+
+                <div class="p-7">
+                    <h4 class="font-semibold text-lg text-ocean mb-4">Destinasi yang Dikunjungi:</h4>
+                    <ul class="space-y-2 text-gray-700 mb-6">
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Pulau Padar — Pemandangan ikonik & matahari terbenam</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Pulau Komodo atau Rinca — Lihat naga Komodo</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Kelor Island — Snorkeling & pemandangan hijau</li>
+                        <li class="flex items-start gap-2"><i class="fa-solid fa-check text-green-500 mt-1"></i> Pink Beach — Berenang & foto pantai unik</li>
+                    </ul>
+
+                    <h4 class="font-semibold text-lg text-ocean mb-4">Rincian Perjalanan:</h4>
+                    <div class="space-y-4 text-gray-700">
+                        <div class="bg-sand/30 p-4 rounded-xl">
+                            <p class="font-bold text-ocean">Hari 1: Labuan Bajo → Padar → Pink Beach → Bermalam di Kapal</p>
+                            <p class="text-sm">Pagi penjemputan, langsung menuju Pulau Padar untuk trekking & pemandangan terbaik, lanjut ke Pink Beach, makan malam & bermalam di kapal.</p>
+                        </div>
+                        <div class="bg-sand/30 p-4 rounded-xl">
+                            <p class="font-bold text-ocean">Hari 2: Pulau Komodo/Rinca → Kelor → Kembali ke Labuan Bajo</p>
+                            <p class="text-sm">Pagi trekking melihat naga Komodo, snorkeling di Kelor Island yang airnya jernih, lalu perjalanan pulang ke pelabuhan Labuan Bajo.</p>
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/6285737536389?text=Halo%20Tim!%20Saya%20tertarik%20ikut%20Paket%202D1N%20Komodo.%20Boleh%20info%20jadwal%20dan%20ketersediaan?%0A%0A📅%20Tanggal%3A%0A👥%20Jumlah%20orang%3A" target="_blank"
+                       class="mt-6 block w-full bg-coral text-white text-center py-3 rounded-full font-semibold hover:bg-coral/90 transition-colors">
+                        Pesan Paket 2D1N via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimoni Tamu -->
+<section id="testimoni" class="bg-sand/30 py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-14">
+            <span class="text-coral font-semibold text-sm uppercase tracking-wider">Kata Mereka</span>
+            <h2 class="font-display text-3xl md:text-5xl font-bold text-ocean mt-2 mb-4">Cerita Tamu yang Sudah Berlayar</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Ratusan wisatawan telah merasakan petualangan Komodo bersama kami. Berikut kata mereka:</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <!-- Testimoni 1 -->
+            <div class="bg-white p-6 rounded-2xl card-shadow">
+                <div class="flex text-yellow-400 mb-4 text-xl">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-gray-600 italic mb-6">"Pengalaman luar biasa! Kapal bersih, makanan enak, krunya sangat ramah. Saya sendirian ikut open trip dan malah dapat teman baru dari berbagai kota. Sangat direkomendasikan!"</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-ocean/20 rounded-full flex items-center justify-center text-ocean font-bold">DS</div>
+                    <div>
+                        <h4 class="font-bold text-gray-800">Dewi Sari</h4>
+                        <p class="text-sm text-gray-500">Jakarta — Paket 3D2N</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimoni 2 -->
+            <div class="bg-white p-6 rounded-2xl card-shadow">
+                <div class="flex text-yellow-400 mb-4 text-xl">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-gray-600 italic mb-6">"Padar sunrise itu benar-benar pemandangan terbaik sepanjang hidup saya! Itinerary-nya pas, tidak terburu-buru. Pemandunya sangat informatif dan sabar menjelaskan tentang naga Komodo. Terima kasih!"</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-coral/20 rounded-full flex items-center justify-center text-coral font-bold">BR</div>
+                    <div>
+                        <h4 class="font-bold text-gray-800">Budi Rahmat</h4>
+                        <p class="text-sm text-gray-500">Surabaya — Paket 2D1N</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Testimoni 3 -->
+            <div class="bg-white p-6 rounded-2xl card-shadow">
+                <div class="flex text-yellow-400 mb-4 text-xl">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p class="text-gray-600 italic mb-6">"Bisa berenang bersama manta di Manta Point itu mimpi jadi nyata! Dokumentasi fotonya juga bagus, dapat foto drone gratis. Proses booking mudah, komunikasi cepat via WhatsApp. Puas!"</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 bg-ocean/20 rounded-full flex items-center justify-center text-ocean font-bold">RA</div>
+                    <div>
+                        <h4 class="font-bold text-gray-800">Rina Andriani</h4>
+                        <p class="text-sm text-gray-500">Bandung — Paket 3D2N</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-12 text-center">
+            <div class="inline-flex flex-wrap justify-center gap-8 bg-white p-6 rounded-2xl card-shadow">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-ocean">500+</div>
+                    <div class="text-gray-600">Tamu Puas</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-ocean">4.9/5</div>
+                    <div class="text-gray-600">Rating Tamu</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-ocean">100+</div>
+                    <div class="text-gray-600">Keberangkatan Berjalan</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-ocean">3+ Tahun</div>
+                    <div class="text-gray-600">Melayani Anda</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-20 px-4">
+    <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-14">
+            <span class="text-coral font-semibold text-sm uppercase tracking-wider">Pertanyaan Umum</span>
+            <h2 class="font-display text-3xl md:text-5xl font-bold text-ocean mt-2 mb-4">Yang Sering Ditanyakan</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Jawaban cepat untuk pertanyaan yang paling sering kami terima</p>
+        </div>
+
+        <div class="space-y-4">
+            <details class="bg-white rounded-2xl card-shadow group">
+                <summary class="p-6 cursor-pointer list-none font-semibold text-lg text-ocean flex justify-between items-center">
+                    Bagaimana cara memesan tempat?
+                    <i class="fa-solid fa-chevron-down text-coral transition-transform group-open:rotate-180"></i>
+                </summary>
+                <div class="px-6 pb-6 text-gray-700">
+                    Cukup kirim pesan via WhatsApp ke nomor kami +62 857-3753-6389. Sebutkan tanggal yang diinginkan, jumlah orang, dan pilihan paket. Kami akan cek ketersediaan dan kirimkan detail pembayaran. Uang muka 30% untuk konfirmasi tempat.
+                </div>
+            </details>
+
+            <details class="bg-white rounded-2xl card-shadow group">
+                <summary class="p-6 cursor-pointer list-none font-semibold text-lg text-ocean flex justify-between items-center">
+                    Apakah jadwal keberangkatan bisa dibatalkan jika peserta sedikit?
+                    <i class="fa-solid fa-chevron-down text-coral transition-transform group-open:rotate-180"></i>
+                </summary>
+                <div class="px-6 pb-6 text-gray-700">
+                    Tidak! Kami komitmen menjaga jadwal tetap berjalan sesuai tanggal yang terjadwal. Minimal peserta per kapal adalah 6 orang. Jika belum terpenuhi, kami akan tawarkan tanggal alternatif atau pengembalian dana penuh.
+                </div>
+            </details>
+
+            <details class="bg-white rounded-2xl card-shadow group">
+                <summary class="p-6 cursor-pointer list-none font-semibold text-lg text-ocean flex justify-between items-center">
+                    Apa yang harus saya bawa untuk perjalanan ini?
+                    <i class="fa-solid fa-chevron-down text-coral transition-transform group-open:rotate-180"></i>
+                </summary>
+                <div class="px-6 pb-6 text-gray-700">
+                    Bawa pakaian nyaman, baju renang, tabir surya, topi/kacamata hitam, obat pribadi, sandal gunung untuk trekking, dan tas kering untuk menyimpan barang elektronik saat snorkeling. Kami sediakan handuk & alat snorkeling.
+                </div>
+            </details>
+
+            <details class="bg-white rounded-2xl card-shadow group">
+                <summary class="p-6 cursor-pointer list-none font-semibold text-lg text-ocean flex justify-between items-center">
+                    Apakah harga sama untuk dewasa dan anak-anak?
+                    <i class="fa-solid fa-chevron-down text-coral transition-transform group-open:rotate-180"></i>
+                </summary>
+                <div class="px-6 pb-6 text-gray-700">
+                    Anak usia 4–11 tahun mendapat diskon khusus. Anak di bawah 4 tahun biasanya gratis (tanpa tempat tidur terpisah). Silakan tanya ke kami untuk harga pastinya sesuai jumlah umur di rombongan Anda.
+                </div>
+            </details>
+
+            <details class="bg-white rounded-2xl card-shadow group">
+                <summary class="p-6 cursor-pointer list-none font-semibold text-lg text-ocean flex justify-between items-center">
+                    Bagaimana kebijakan pembatalan & pengembalian dana?
+                    <i class="fa-solid fa-chevron-down text-coral transition-transform group-open:rotate-180"></i>
+                </summary>
+                <div class="px-6 pb-6 text-gray-700">
+                    Pembatalan ≥7 hari sebelum = pengembalian dana penuh. Pembatalan 3–6 hari sebelum = ganti tanggal lain atau pengembalian 70%. Pembatalan &lt;3 hari sebelum = tidak ada pengembalian dana. Namun Anda bisa mengalihkan nama ke orang lain.
+                </div>
+            </details>
+
+            <details class="bg-white rounded-2xl card-shadow group">
+                <summary class="p-6 cursor-pointer list-none font-semibold text-lg text-ocean flex justify-between items-center">
+                    Apakah ada toilet di dalam kapal? Apakah kabin ber-AC?
+                    <i class="fa-solid fa-chevron-down text-coral transition-transform group-open:rotate-180"></i>
+                </summary>
+                <div class="px-6 pb-6 text-gray-700">
+                    Ya! Setiap kabin memiliki AC yang bisa diatur suhunya, tempat tidur nyaman, dan kamar mandi dalam dengan air bersih. Kapal kami bukan kapal kayu biasa — kami utamakan kenyamanan selama perjalanan.
+                </div>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- Fasilitas -->
+<section id="fasilitas" class="bg-sand/30 py-20 px-4">
+    <div class="max-w-7xl mx-auto">
+        <div class="text-center mb-14">
+            <h2 class="font-display text-3xl md:text-5xl font-bold text-ocean mb-4">Fasilitas Perjalanan</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">Apa saja yang Anda dapatkan dan apa yang perlu disiapkan sendiri</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-3xl p-7 card-shadow">
+                <h3 class="font-display text-2xl font-bold text-green-600 mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-circle-check text-2xl"></i> Yang Termasuk
+                </h3>
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-1"></i> Makan lengkap selama di kapal (sarapan, makan siang, makan malam + air mineral, kopi & teh)</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-1"></i> Alat snorkeling lengkap</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-1"></i> Kapten & seluruh awak kapal yang ramah & profesional</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-1"></i> Dokumentasi foto selama perjalanan + foto drone (jika cuaca mendukung)</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-1"></i> Penjemputan & pengantaran dari hotel atau bandara di Labuan Bajo</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-check text-green-500 mt-1"></i> Akomodasi kabin ber-AC di kapal</li>
+                </ul>
+            </div>
+
+            <div class="bg-white rounded-3xl p-7 card-shadow">
+                <h3 class="font-display text-2xl font-bold text-red-500 mb-6 flex items-center gap-3">
+                    <i class="fa-solid fa-circle-xmark text-2xl"></i> Tidak Termasuk
+                </h3>
+                <ul class="space-y-3 text-gray-700">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-400 mt-1"></i> Tiket masuk Taman Nasional Komodo & biaya perlindungan satwa (bayar di lokasi)</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-400 mt-1"></i> Tiket pesawat menuju & pulang dari Labuan Bajo</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-400 mt-1"></i> Minuman tambahan di luar yang tercantum (soda, jus, alkohol)</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-400 mt-1"></i> Pengeluaran pribadi seperti suvenir, tip kru, aktivitas tambahan</li>
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-xmark text-red-400 mt-1"></i> Asuransi perjalanan — disarankan pesan sendiri sebelum berangkat</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Booking / Kontak -->
+<section id="booking" class="bg-ocean text-white py-20 px-4">
+    <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-10">
+            <h2 class="font-display text-3xl md:text-5xl font-bold mb-4">Siap Berlayar ke Komodo?</h2>
+            <p class="text-lg text-sand/90 max-w-2xl mx-auto">Jangan tunggu sampai tempat penuh! Spot terbatas setiap keberangkatan, terutama saat musim liburan. Kirim pesan sekarang — kami bantu cek ketersediaan tanpa biaya konsultasi.</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20 mb-8">
+            <h3 class="font-display text-2xl font-bold mb-6 text-center">Syarat Ringkas</h3>
+            <ul class="space-y-3 text-lg max-w-2xl mx-auto">
+                <li class="flex items-start gap-3"><i class="fa-solid fa-check text-sand mt-1"></i> Uang muka 30% untuk konfirmasi tempat, pelunasan sebelum keberangkatan</li>
+                <li class="flex items-start gap-3"><i class="fa-solid fa-check text-sand mt-1"></i> Pembatalan 7 hari sebelum = uang kembali penuh; di bawah 7 hari dapat dialihkan ke tanggal lain</li>
+                <li class="flex items-start gap-3"><i class="fa-solid fa-check text-sand mt-1"></i> Itinerary dapat berubah karena cuaca & kondisi laut demi keselamatan bersama</li>
+            </ul>
+        </div>
+
+        <div class="text-center">
+            <a href="https://wa.me/6285737536389?text=Halo%20Tim!%20Saya%20tertarik%20ikut%20Open%20Trip%20Komodo.%20Boleh%20tanya%20info%20lebih%20lanjut?%0A%0A📅%20Tanggal%3A%0A👥%20Jumlah%20orang%3A%0A💡%20Pertanyaan%3A" 
+               target="_blank"
+               class="inline-flex items-center justify-center gap-3 bg-green-500 hover:bg-green-600 text-white py-5 px-10 rounded-full text-xl font-semibold transition-all shadow-lg">
+                <i class="fa-brands fa-whatsapp fa-2x"></i>
+                Konsultasi & Pesan: +62 857-3753-6389
+            </a>
+            <p class="mt-4 text-sand/80">Kami merespons pesan secepatnya, biasanya dalam 1–2 jam</p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-gray-900 text-gray-300 py-10 px-4">
+    <div class="max-w-7xl mx-auto text-center">
+        <h3 class="font-display text-2xl font-bold text-white mb-3">Komodo Open Trip</h3>
+        <p class="max-w-md mx-auto mb-4">Mitra perjalanan terpercaya Anda menjelajahi keajaiban Taman Nasional Komodo dari Labuan Bajo, Flores.</p>
+        <p class="text-lg mb-4"><i class="fa-brands fa-whatsapp text-green-500"></i> WhatsApp: +62 857-3753-6389</p>
+        <p class="text-sm text-gray-500">&copy; 2026 Komodo Open Trip. Semua hak dilindungi.</p>
+    </div>
+</footer>
+
+<!-- Tombol WhatsApp Melayang -->
+<a href="https://wa.me/6285737536389?text=Halo%20Tim!%20Saya%20tertarik%20ikut%20Open%20Trip%20Komodo.%20Boleh%20tanya%20info%20lebih%20lanjut?" target="_blank" 
+   class="fixed bottom-6 right-6 bg-green-500 text-white w-16 h-16 rounded-full flex items-center justify-center text-3xl shadow-2xl z-40 hover:bg-green-600 transition-colors">
+    <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
